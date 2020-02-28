@@ -1,4 +1,4 @@
-# Concept
+# Idee
 
 Dating app waarbij je mensen hun favoriete video's kan bekijken om te zien of jullie dezelfde humor hebben.
 
