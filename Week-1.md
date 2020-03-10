@@ -11,7 +11,35 @@ Tinder is één van de populairste dating apps. Tinder maakt gebruik van 'swipen
 
 ### Leuke interacties
 
+* Swipen.
+* Superliken.
+* Favoriete nummer op profiel zetten.
+* Verbinden met instagram om instagram foto's te weergeven.
+* Verbinden met spotify om favoriete artiesten te weergeven.
 
+## Bumble
+
+Bumble is net zoals tinder een swiping app met een paar veranderingen. Bijvoorbeeld, met bumble kan je niet alleen dates zoeken maar ook nieuwe vrienden en netwerken voor je carrière.
+
+### Leuke interacties
+
+* Swipen.
+* Vragenlijst om meer te kunnen weten over een persoon.
+* Profielvragen om gesprekken te beginnen.
+* Verbinden met instagram.
+* Verbinden met spotify.
+
+## Happn
+
+Happen is net zoals tinder en bumble aangezien je kan swipen. Wat happn anders maakt is dat het werkt met locatie en je kan zien wie allemaal in de buurt van je geweest zijn zodat je mensen om je heen kan leren kennen.
+
+### Leuke interacties
+
+* Swipen.
+* Via locatie mensen te zien krijgen.
+* Informatie invullen over jezelf
+* Verbinden met instagram.
+* Verbinden met spotify.
 
 
 
