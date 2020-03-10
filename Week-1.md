@@ -41,6 +41,7 @@ Happen is net zoals tinder en bumble aangezien je kan swipen. Wat happn anders m
 * Verbinden met instagram.
 * Verbinden met spotify.
 
+# Style guide
 
-
+![Style guide ](https://user-images.githubusercontent.com/51541543/76307944-13017580-62ca-11ea-834a-11741f6a0049.png)
 
