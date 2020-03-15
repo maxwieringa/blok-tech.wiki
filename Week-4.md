@@ -38,3 +38,6 @@ Een while loop blijft de statement herhalen terwijl de conditie true terug geeft
 
 ## Higher order functions
 
+Functions that operate on other functions, either by taking them as arguments or by returning them, are called higher-order functions.
+
+Higher-order functions allow us to abstract over actions, not just values. They come in several forms. For example, we can have functions that create new functions.
