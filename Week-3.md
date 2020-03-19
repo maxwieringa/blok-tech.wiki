@@ -53,3 +53,7 @@ Handlebars is een templating engine die net tussen pug en EJS zit qua gebruik. H
 
 #### Voorbeeld
 ![Voorbeeld Handlebars](https://user-images.githubusercontent.com/51541543/77082050-d89b8500-69fb-11ea-87c0-0e5409970f3c.png)
+
+### Conclusie
+
+Ik ga EJS gebruiken want het is voor mij het makkelijkste om te gebruiken aangezien er niks veranderd aan de javascript en html.
