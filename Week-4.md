@@ -1,3 +1,29 @@
+# MoSCoW & requirements
+
+## Requirements
+
+* Matches weergeven
+* Matches sorteren
+* Matches verwijderen
+* Voorbeeld te zien krijgen als hover
+* Favorieten
+
+## MoSCoW
+
+### Must have:
+
+* Matches weergeven
+* Matches verwijderen
+
+### Should have:
+
+* Matches sorteren
+
+### Could have: 
+
+* Voorbeeld te zien krijgen als hover
+* Favorieten
+
 # Technisch onderzoek
 
 ## Looping
