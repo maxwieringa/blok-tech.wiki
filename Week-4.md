@@ -26,6 +26,16 @@
 
 # Technisch onderzoek
 
+## Linting
+
+### Wat is linting?
+
+Met linten wordt er een code style aangehouden zodat je code schrijft op dezelfde manier. Hierdoor wordt je code consistent en makkelijker te begrijpen door andere mensen. Voor javascript hebt je onder andere JSLint, JSHint en ESLint waardoor je verschillende code styles kan aanhouden.
+
+### Syntax en stylistic errors
+
+Een syntax is de regels waar een taal aan moet houden. Wanneer je een syntax error maakt doe je dus iets wat niet volgens de regels van de taal gaat. Wanneer je een stylistic error maakt maak je een fout met de stijl van de code. Je kan bijvoorbeeld in javascript soms wel en soms niet een ';' gebruiken om een regel te sluiten. Dit is geen syntax error aangezien je geen ';' hoeft te gebruiken maar het is dan niet in dezelfde stijl.
+
 ## Looping
 
 The statements for loops provided in JavaScript are:
