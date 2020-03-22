@@ -36,6 +36,8 @@ Met linten wordt er een code style aangehouden zodat je code schrijft op dezelfd
 
 Een syntax is de regels waar een taal aan moet houden. Wanneer je een syntax error maakt doe je dus iets wat niet volgens de regels van de taal gaat. Wanneer je een stylistic error maakt maak je een fout met de stijl van de code. Je kan bijvoorbeeld in javascript soms wel en soms niet een ';' gebruiken om een regel te sluiten. Dit is geen syntax error aangezien je geen ';' hoeft te gebruiken maar het is dan niet in dezelfde stijl.
 
+Bron: [https://www.perforce.com/blog/qac/why-linting-important-and-how-use-lint-tools](https://www.perforce.com/blog/qac/why-linting-important-and-how-use-lint-tools)
+
 ## Looping
 
 The statements for loops provided in JavaScript are:
@@ -72,8 +74,12 @@ Een while loop blijft de statement herhalen terwijl de conditie true terug geeft
 
 ### For...of statement
 
+Bron: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
+
 ## Higher order functions
 
 Functions that operate on other functions, either by taking them as arguments or by returning them, are called higher-order functions.
 
 Higher-order functions allow us to abstract over actions, not just values. They come in several forms. For example, we can have functions that create new functions.
+
+Bron: [https://eloquentjavascript.net/05_higher_order.html](https://eloquentjavascript.net/05_higher_order.html)
