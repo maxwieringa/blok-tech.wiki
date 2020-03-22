@@ -10,8 +10,8 @@ Wanneer ik op de bank zit wil ik mijn matches hun profiel bekijken om te zien of
 
 ## Wireflow
 
-![Wireflow](https://user-images.githubusercontent.com/51541543/77072379-e0ecc380-69ed-11ea-8688-10ac42a43fba.jpg)
+![Wireflow](https://user-images.githubusercontent.com/51541543/77261275-a739e800-6c8d-11ea-9940-378be2604c99.jpg)
 
 ## States
 
-![States](https://user-images.githubusercontent.com/51541543/77072259-b438ac00-69ed-11ea-9742-2c329b0e77ab.jpg)
+![States](https://user-images.githubusercontent.com/51541543/77262018-11a15700-6c93-11ea-8894-f1b9c062c925.jpg)
