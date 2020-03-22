@@ -21,6 +21,8 @@ Embedded JavaScript (EJS) is een templating taal die het simpel maakt om javascr
 
 ![Voorbeeld EJS](https://user-images.githubusercontent.com/51541543/77079092-c4ee1f80-69f7-11ea-8cf4-792bf9596926.png)
 
+Bron: [https://ejs.co](https://ejs.co)
+
 ### Pug
 
 Pug is een templating taal die elegante html maakt volgens veel developers.
@@ -38,6 +40,8 @@ Pug is een templating taal die elegante html maakt volgens veel developers.
 
 ![Voorbeeld Pug](https://user-images.githubusercontent.com/51541543/77080941-3af38600-69fa-11ea-8ef5-be07bfb44691.png)
 
+Bron: [https://pugjs.org/api/getting-started.html](https://pugjs.org/api/getting-started.html)
+
 ### Handlebars
 
 Handlebars is een templating engine die net tussen pug en EJS zit qua gebruik. Het is net anders dan normaal javascript maar de tags zijn er nog wel inplaats van bij pug.
@@ -54,6 +58,8 @@ Handlebars is een templating engine die net tussen pug en EJS zit qua gebruik. H
 #### Voorbeeld
 ![Voorbeeld Handlebars](https://user-images.githubusercontent.com/51541543/77082050-d89b8500-69fb-11ea-87c0-0e5409970f3c.png)
 
+Bron: [https://handlebarsjs.com](https://handlebarsjs.com)
+
 ### Conclusie
 
-Ik ga EJS gebruiken want het is voor mij het makkelijkste om te gebruiken aangezien er niks veranderd aan de javascript en html.
+Ik ga EJS gebruiken want het heeft een duidelijke documentatie en heeft een grote en actieve community waardoor het makkelijker is om eventuele problemen op te lossen. De manier waarop EJS javascript gebruikt in een html pagina zorgt ervoor dat het tijd bespaard omdat er niet veel nieuwe dingen geleerd moeten worden.
