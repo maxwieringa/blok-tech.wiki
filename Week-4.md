@@ -26,6 +26,13 @@
 
 # Technisch onderzoek
 
+## Handige Packages
+
+* Atom-beautify
+* Atom-live-server
+* ESLint
+* Emmet
+
 ## Linting
 
 ### Wat is linting?
@@ -37,6 +44,23 @@ Met linten wordt er een code style aangehouden zodat je code schrijft op dezelfd
 Een syntax is de regels waar een taal aan moet houden. Wanneer je een syntax error maakt doe je dus iets wat niet volgens de regels van de taal gaat. Wanneer je een stylistic error maakt maak je een fout met de stijl van de code. Je kan bijvoorbeeld in javascript soms wel en soms niet een ';' gebruiken om een regel te sluiten. Dit is geen syntax error aangezien je geen ';' hoeft te gebruiken maar het is dan niet in dezelfde stijl.
 
 Bron: [https://www.perforce.com/blog/qac/why-linting-important-and-how-use-lint-tools](https://www.perforce.com/blog/qac/why-linting-important-and-how-use-lint-tools)
+
+## Code styles
+
+Een code style zijn regels en richtlijnen waar je aan moet houden wanneer je code schrijft zodat je code consistent blijft en je niet dingen hoeft te gokken want je kan naar de style guide kijken.
+
+### Airbnb
+
+* Gebruikt inplaats van var, const en let om variabelen aan te geven.
+* Maakt gebruik van camelcase.
+* Functies maken ze aan in een variabel en geven de variabel een korte naam en de functie geven ze een langere meer beschrijvende naam.
+* Declareren nooit een functie in een if, while, etc. maar declareren functies in een variabel.
+
+### Google
+
+* Gebruikt const en let voor variabelen.
+* Package en methods namen gebruiken lower camel case en class namen gebruiken upper camel case.
+* Functies krijgen een beschrijvende naam.
 
 ## Looping
 
