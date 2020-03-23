@@ -17,3 +17,5 @@ Wanneer je code gecheckt is kan je deze mergen met de development branch of de m
 ### Waarom zou je een project forken?
 
 Wanneer je een project forkt maak je een persoonlijke versie van het project. Wanneer je een project geforket hebt kan je aanpassingen maken zonder dat de andere persoon het door heeft en er last van kan hebben. Wanneer je aanpassingen maakt waarvan je denkt dat de andere persoon het gebruiken kan heb je de mogelijkheid om pull requests te maken zodat de persoon deze kan bekijken. 
+
+Bron: [https://guides.github.com/introduction/flow/](https://guides.github.com/introduction/flow/)
