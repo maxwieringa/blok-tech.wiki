@@ -1,5 +1,36 @@
 # Technisch onderzoek
 
+## Database
+
+### MongoDB
+
+MongoDB is een database wat alle data als een soort JSON document opslaat. Hierdoor is het gemakkelijk om mee te werken en overzichtelijk om te bekijken. 
+
+![MongoDB data](https://docs.mongodb.com/manual/_images/crud-annotated-document.bakedsvg.svg)
+
+MongoDB kan lokaal of online worden gehost. Het voordeel van lokaal hosten is dat je geen wifi nodig hebt om er in te werken. Het nadeel is dat de database ruimte opneemt op je computer. Als je MongoDB online host gebruik je MongoDB Atlas. Atlas is een DataBase as a Service (DBaaS) het voordeel aan online hosten is dat het geen ruimte in neemt op je computer. Nadelen zijn dat je wifi nodig hebt om er in te werken en heb je een tragere verbinding. Ik ga online de database hosten zodat mijn laptop meer ruimte overhoud.
+
+Bron: [https://docs.mongodb.com/manual/introduction/](https://docs.mongodb.com/manual/introduction/)
+
+### Mongoose
+
+Mongoose is een Object Document Mapper (ODM). Met mongoose kan je een object benoemen met een schema die dan wordt gemapt wordt in een MongoDB document. Met schema's kan je gemakkelijk zeggen hoe je data eruit komt te zien. Mongoose maakt het makkelijker om met MongoDB te werken dankzij het maken van schema's. Een schema kan 10 verschillende SchemaTypes hebben:
+
+1. String
+2. Number 
+3. Date
+4. Buffer
+5. Boolean
+6. Mixed 
+7. ObjectId
+8. Array
+9. Decimal128
+10. Map  
+
+Bronnen: [https://mongoosejs.com/docs/guide.html](https://mongoosejs.com/docs/guide.html)
+
+[https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527](https://code.tutsplus.com/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527)
+
 ## GitHub Flow
 
 ### Branch based workflow
