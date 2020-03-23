@@ -26,7 +26,7 @@
 
 # Technisch onderzoek
 
-## Handige Packages
+## Handige Plugins
 
 * Atom-beautify
 * Atom-live-server
