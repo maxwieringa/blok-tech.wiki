@@ -51,5 +51,5 @@ Happen is net zoals tinder en bumble aangezien je kan swipen. Wat happn anders m
 
 # Style guide
 
-![Style guide ](https://user-images.githubusercontent.com/51541543/76307944-13017580-62ca-11ea-834a-11741f6a0049.png)
+![Style guide ](https://user-images.githubusercontent.com/51541543/77270662-db70d100-6cac-11ea-92fe-89be5d539c76.png)
 
